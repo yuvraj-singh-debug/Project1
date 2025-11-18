@@ -1,0 +1,56 @@
+#loader {
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #000;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all ease 0.8s;
+  overflow: hidden;
+}
+
+.text {
+  position: absolute;
+  font-size: 4vw;
+  font-weight: 700;
+  color: transparent;
+  background-image: linear-gradient(90deg, #3d0dfc, #fff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  opacity: 0;
+  animation: fadeSequence 1.5s ease-in-out forwards;
+}
+
+.text1 {
+  animation-delay: 0s;
+}
+.text2 {
+  animation-delay: 1.5s;
+}
+.text3 {
+  animation-delay: 3s;
+}
+
+@keyframes fadeSequence {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
